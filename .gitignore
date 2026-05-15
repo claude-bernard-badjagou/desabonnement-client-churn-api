@@ -1,0 +1,116 @@
+# ==========================================
+# ENVIRONNEMENTS VIRTUELS
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+
+# ==========================================
+# PYTHON
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# ==========================================
+# TESTS ET COVERAGE
+# ==========================================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+nosetests.xml
+test-results/
+
+# ==========================================
+# LOGS
+# ==========================================
+logs/
+*.log
+build_log.txt
+
+# ==========================================
+# DONNEES - NE JAMAIS VERSIONNER
+# ==========================================
+data/
+*.csv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.zip
+*.tar.gz
+
+# ==========================================
+# VARIABLES D ENVIRONNEMENT
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# DOCKER
+# ==========================================
+.docker/
+
+# ==========================================
+# VS CODE
+# ==========================================
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# ==========================================
+# CLAUDE CODE
+# ==========================================
+.claudeignore
+CLAUDE.md
+
+# ==========================================
+# JUPYTER NOTEBOOKS - OUTPUTS UNIQUEMENT
+# ==========================================
+*.ipynb_checkpoints/
+.ipynb_checkpoints/
+
+# ==========================================
+# WINDOWS
+# ==========================================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ==========================================
+# MACOS
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ==========================================
+# SECURITE - CRITIQUE
+# ==========================================
+*.pem
+*.key
+*.p12
+secrets/
+credentials/

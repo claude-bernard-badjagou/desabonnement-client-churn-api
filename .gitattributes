@@ -1,0 +1,23 @@
+# Fins de ligne automatiques selon le type de fichier
+* text=auto
+
+# Fichiers Python - toujours LF
+*.py text eol=lf
+
+# Fichiers de configuration - toujours LF
+*.json text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+*.toml text eol=lf
+*.txt  text eol=lf
+*.md   text eol=lf
+
+# Dockerfile - toujours LF
+Dockerfile text eol=lf
+
+# Fichiers binaires - pas de conversion
+*.ubj binary
+*.pkl binary
+*.png binary
+*.jpg binary
+*.zip binary

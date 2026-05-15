@@ -1,0 +1,15 @@
+{
+  "model": "XGBoost v2",
+  "version": "2.0",
+  "auc_roc": 0.865,
+  "f1_score": 0.7958,
+  "n_features": 20,
+  "n_train": 67267,
+  "seuil_churn": 270,
+  "features_exclues": [
+    "recence_jours",
+    "anciennete_jours",
+    "mois_premiere",
+    "trimestre_premier"
+  ]
+}
