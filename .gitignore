@@ -41,17 +41,16 @@ nosetests.xml
 test-results/
 
 # ==========================================
-# LOGS
+# LOGS - DONNÉES RUNTIME
 # ==========================================
 logs/
 *.log
 build_log.txt
 
 # ==========================================
-# DONNEES - NE JAMAIS VERSIONNER
+# DONNÉES GÉNÉRÉES - NE JAMAIS VERSIONNER
 # ==========================================
 data/
-*.csv
 *.parquet
 *.feather
 *.h5
@@ -60,11 +59,26 @@ data/
 *.tar.gz
 
 # ==========================================
-# VARIABLES D ENVIRONNEMENT
+# VARIABLES D'ENVIRONNEMENT / SECRETS
 # ==========================================
 .env
 .env.*
 !.env.example
+*.pem
+*.key
+*.p12
+*.crt
+*.pfx
+secrets/
+credentials/
+*.secret
+service_account*.json
+
+# ==========================================
+# MODÈLES RÉENTRAÎNÉS (générés au runtime)
+# ==========================================
+model/xgboost_churn_v2_retrained.ubj
+model/model_card_retrained.json
 
 # ==========================================
 # DOCKER
@@ -72,11 +86,12 @@ data/
 .docker/
 
 # ==========================================
-# VS CODE
+# IDE
 # ==========================================
 .vscode/
 !.vscode/extensions.json
 !.vscode/settings.json
+.idea/
 
 # ==========================================
 # CLAUDE CODE
@@ -85,7 +100,7 @@ data/
 CLAUDE.md
 
 # ==========================================
-# JUPYTER NOTEBOOKS - OUTPUTS UNIQUEMENT
+# JUPYTER NOTEBOOKS
 # ==========================================
 *.ipynb_checkpoints/
 .ipynb_checkpoints/
@@ -105,12 +120,3 @@ $RECYCLE.BIN/
 .DS_Store
 .AppleDouble
 .LSOverride
-
-# ==========================================
-# SECURITE - CRITIQUE
-# ==========================================
-*.pem
-*.key
-*.p12
-secrets/
-credentials/
